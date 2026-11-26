@@ -1,0 +1,637 @@
+[
+  {
+    "file": "famous/pepsi-com.png",
+    "name": "Pepsi",
+    "aliases": [
+      "pepsi cola"
+    ],
+    "category": "food",
+    "source": "https://logo.dev (pepsi.com)"
+  },
+  {
+    "file": "famous/subway-com.png",
+    "name": "Subway",
+    "category": "food",
+    "source": "https://logo.dev (subway.com)"
+  },
+  {
+    "file": "famous/dominos-com.png",
+    "name": "Domino's",
+    "aliases": [
+      "dominos pizza"
+    ],
+    "category": "food",
+    "source": "https://logo.dev (dominos.com)"
+  },
+  {
+    "file": "famous/pizzahut-com.png",
+    "name": "Pizza Hut",
+    "category": "food",
+    "source": "https://logo.dev (pizzahut.com)"
+  },
+  {
+    "file": "famous/dunkindonuts-com.png",
+    "name": "Dunkin'",
+    "aliases": [
+      "dunkin donuts"
+    ],
+    "category": "food",
+    "source": "https://logo.dev (dunkindonuts.com)"
+  },
+  {
+    "file": "famous/wendys-com.png",
+    "name": "Wendy's",
+    "category": "food",
+    "source": "https://logo.dev (wendys.com)"
+  },
+  {
+    "file": "famous/popeyes-com.png",
+    "name": "Popeyes",
+    "category": "food",
+    "source": "https://logo.dev (popeyes.com)"
+  },
+  {
+    "file": "famous/krispykreme-com.png",
+    "name": "Krispy Kreme",
+    "category": "food",
+    "source": "https://logo.dev (krispykreme.com)"
+  },
+  {
+    "file": "famous/chipotle-com.png",
+    "name": "Chipotle",
+    "category": "food",
+    "source": "https://logo.dev (chipotle.com)"
+  },
+  {
+    "file": "famous/7-eleven-com.png",
+    "name": "7-Eleven",
+    "aliases": [
+      "seven eleven",
+      "711"
+    ],
+    "category": "food",
+    "source": "https://logo.dev (7-eleven.com)"
+  },
+  {
+    "file": "famous/heineken-com.png",
+    "name": "Heineken",
+    "category": "food",
+    "source": "https://logo.dev (heineken.com)"
+  },
+  {
+    "file": "famous/budweiser-com.png",
+    "name": "Budweiser",
+    "aliases": [
+      "bud"
+    ],
+    "category": "food",
+    "source": "https://logo.dev (budweiser.com)"
+  },
+  {
+    "file": "famous/nestle-com.png",
+    "name": "Nestlé",
+    "category": "food",
+    "source": "https://logo.dev (nestle.com)"
+  },
+  {
+    "file": "famous/nutella-com.png",
+    "name": "Nutella",
+    "category": "food",
+    "source": "https://logo.dev (nutella.com)"
+  },
+  {
+    "file": "famous/lays-com.png",
+    "name": "Lay's",
+    "category": "food",
+    "source": "https://logo.dev (lays.com)"
+  },
+  {
+    "file": "famous/doritos-com.png",
+    "name": "Doritos",
+    "category": "food",
+    "source": "https://logo.dev (doritos.com)"
+  },
+  {
+    "file": "famous/pringles-com.png",
+    "name": "Pringles",
+    "category": "food",
+    "source": "https://logo.dev (pringles.com)"
+  },
+  {
+    "file": "famous/oreo-com.png",
+    "name": "Oreo",
+    "category": "food",
+    "source": "https://logo.dev (oreo.com)"
+  },
+  {
+    "file": "famous/mms-com.png",
+    "name": "M&M's",
+    "aliases": [
+      "m and m",
+      "m and ms"
+    ],
+    "category": "food",
+    "source": "https://logo.dev (mms.com)"
+  },
+  {
+    "file": "famous/fanta-com.png",
+    "name": "Fanta",
+    "category": "food",
+    "source": "https://logo.dev (fanta.com)"
+  },
+  {
+    "file": "famous/sprite-com.png",
+    "name": "Sprite",
+    "category": "food",
+    "source": "https://logo.dev (sprite.com)"
+  },
+  {
+    "file": "famous/monsterenergy-com.png",
+    "name": "Monster Energy",
+    "aliases": [
+      "monster"
+    ],
+    "category": "food",
+    "source": "https://logo.dev (monsterenergy.com)"
+  },
+  {
+    "file": "famous/gatorade-com.png",
+    "name": "Gatorade",
+    "category": "food",
+    "source": "https://logo.dev (gatorade.com)"
+  },
+  {
+    "file": "famous/nespresso-com.png",
+    "name": "Nespresso",
+    "category": "food",
+    "source": "https://logo.dev (nespresso.com)"
+  },
+  {
+    "file": "famous/toblerone-com.png",
+    "name": "Toblerone",
+    "category": "food",
+    "source": "https://logo.dev (toblerone.com)"
+  },
+  {
+    "file": "famous/haribo-com.png",
+    "name": "Haribo",
+    "category": "food",
+    "source": "https://logo.dev (haribo.com)"
+  },
+  {
+    "file": "famous/heinz-com.png",
+    "name": "Heinz",
+    "category": "food",
+    "source": "https://logo.dev (heinz.com)"
+  },
+  {
+    "file": "famous/walmart-com.png",
+    "name": "Walmart",
+    "category": "food",
+    "source": "https://logo.dev (walmart.com)"
+  },
+  {
+    "file": "famous/costco-com.png",
+    "name": "Costco",
+    "category": "food",
+    "source": "https://logo.dev (costco.com)"
+  },
+  {
+    "file": "famous/amazon-com.png",
+    "name": "Amazon",
+    "category": "food",
+    "source": "https://logo.dev (amazon.com)"
+  },
+  {
+    "file": "famous/sephora-com.png",
+    "name": "Sephora",
+    "category": "food",
+    "source": "https://logo.dev (sephora.com)"
+  },
+  {
+    "file": "famous/microsoft-com.png",
+    "name": "Microsoft",
+    "category": "tech",
+    "source": "https://logo.dev (microsoft.com)"
+  },
+  {
+    "file": "famous/adobe-com.png",
+    "name": "Adobe",
+    "category": "tech",
+    "source": "https://logo.dev (adobe.com)"
+  },
+  {
+    "file": "famous/openai-com.png",
+    "name": "OpenAI",
+    "aliases": [
+      "chatgpt"
+    ],
+    "category": "tech",
+    "source": "https://logo.dev (openai.com)"
+  },
+  {
+    "file": "famous/ibm-com.png",
+    "name": "IBM",
+    "category": "tech",
+    "source": "https://logo.dev (ibm.com)"
+  },
+  {
+    "file": "famous/oracle-com.png",
+    "name": "Oracle",
+    "category": "tech",
+    "source": "https://logo.dev (oracle.com)"
+  },
+  {
+    "file": "famous/salesforce-com.png",
+    "name": "Salesforce",
+    "category": "tech",
+    "source": "https://logo.dev (salesforce.com)"
+  },
+  {
+    "file": "famous/canon-com.png",
+    "name": "Canon",
+    "category": "tech",
+    "source": "https://logo.dev (canon.com)"
+  },
+  {
+    "file": "famous/gopro-com.png",
+    "name": "GoPro",
+    "category": "tech",
+    "source": "https://logo.dev (gopro.com)"
+  },
+  {
+    "file": "famous/yahoo-com.png",
+    "name": "Yahoo",
+    "aliases": [
+      "yahoo!"
+    ],
+    "category": "tech",
+    "source": "https://logo.dev (yahoo.com)"
+  },
+  {
+    "file": "famous/linkedin-com.png",
+    "name": "LinkedIn",
+    "category": "apps",
+    "source": "https://logo.dev (linkedin.com)"
+  },
+  {
+    "file": "famous/slack-com.png",
+    "name": "Slack",
+    "category": "apps",
+    "source": "https://logo.dev (slack.com)"
+  },
+  {
+    "file": "famous/disney-com.png",
+    "name": "Disney",
+    "aliases": [
+      "walt disney",
+      "disney+",
+      "disney plus"
+    ],
+    "category": "apps",
+    "source": "https://logo.dev (disney.com)"
+  },
+  {
+    "file": "famous/primevideo-com.png",
+    "name": "Prime Video",
+    "aliases": [
+      "amazon prime",
+      "amazon prime video"
+    ],
+    "category": "apps",
+    "source": "https://logo.dev (primevideo.com)"
+  },
+  {
+    "file": "famous/hulu-com.png",
+    "name": "Hulu",
+    "category": "apps",
+    "source": "https://logo.dev (hulu.com)"
+  },
+  {
+    "file": "famous/marvel-com.png",
+    "name": "Marvel",
+    "category": "apps",
+    "source": "https://logo.dev (marvel.com)"
+  },
+  {
+    "file": "famous/pixar-com.png",
+    "name": "Pixar",
+    "category": "apps",
+    "source": "https://logo.dev (pixar.com)"
+  },
+  {
+    "file": "famous/warnerbros-com.png",
+    "name": "Warner Bros.",
+    "aliases": [
+      "warner brothers",
+      "wb"
+    ],
+    "category": "apps",
+    "source": "https://logo.dev (warnerbros.com)"
+  },
+  {
+    "file": "famous/nintendo-com.png",
+    "name": "Nintendo",
+    "category": "games",
+    "source": "https://logo.dev (nintendo.com)"
+  },
+  {
+    "file": "famous/xbox-com.png",
+    "name": "Xbox",
+    "category": "games",
+    "source": "https://logo.dev (xbox.com)"
+  },
+  {
+    "file": "famous/lego-com.png",
+    "name": "LEGO",
+    "category": "games",
+    "source": "https://logo.dev (lego.com)"
+  },
+  {
+    "file": "famous/minecraft-net.png",
+    "name": "Minecraft",
+    "category": "games",
+    "source": "https://logo.dev (minecraft.net)"
+  },
+  {
+    "file": "famous/pokemon-com.png",
+    "name": "Pokémon",
+    "category": "games",
+    "source": "https://logo.dev (pokemon.com)"
+  },
+  {
+    "file": "famous/blizzard-com.png",
+    "name": "Blizzard",
+    "category": "games",
+    "source": "https://logo.dev (blizzard.com)"
+  },
+  {
+    "file": "famous/callofduty-com.png",
+    "name": "Call of Duty",
+    "aliases": [
+      "cod"
+    ],
+    "category": "games",
+    "source": "https://logo.dev (callofduty.com)"
+  },
+  {
+    "file": "famous/hasbro-com.png",
+    "name": "Hasbro",
+    "category": "games",
+    "source": "https://logo.dev (hasbro.com)"
+  },
+  {
+    "file": "famous/mattel-com.png",
+    "name": "Mattel",
+    "category": "games",
+    "source": "https://logo.dev (mattel.com)"
+  },
+  {
+    "file": "famous/mercedes-benz-com.png",
+    "name": "Mercedes-Benz",
+    "aliases": [
+      "mercedes",
+      "benz"
+    ],
+    "category": "cars",
+    "source": "https://logo.dev (mercedes-benz.com)"
+  },
+  {
+    "file": "famous/landrover-com.png",
+    "name": "Land Rover",
+    "category": "cars",
+    "source": "https://logo.dev (landrover.com)"
+  },
+  {
+    "file": "famous/jaguar-com.png",
+    "name": "Jaguar",
+    "category": "cars",
+    "source": "https://logo.dev (jaguar.com)"
+  },
+  {
+    "file": "famous/lexus-com.png",
+    "name": "Lexus",
+    "category": "cars",
+    "source": "https://logo.dev (lexus.com)"
+  },
+  {
+    "file": "famous/alfaromeo-com.png",
+    "name": "Alfa Romeo",
+    "category": "cars",
+    "source": "https://logo.dev (alfaromeo.com)"
+  },
+  {
+    "file": "famous/harley-davidson-com.png",
+    "name": "Harley-Davidson",
+    "aliases": [
+      "harley"
+    ],
+    "category": "cars",
+    "source": "https://logo.dev (harley-davidson.com)"
+  },
+  {
+    "file": "famous/yamaha-motor-com.png",
+    "name": "Yamaha",
+    "category": "cars",
+    "source": "https://logo.dev (yamaha-motor.com)"
+  },
+  {
+    "file": "famous/kawasaki-com.png",
+    "name": "Kawasaki",
+    "category": "cars",
+    "source": "https://logo.dev (kawasaki.com)"
+  },
+  {
+    "file": "famous/michelin-com.png",
+    "name": "Michelin",
+    "category": "cars",
+    "source": "https://logo.dev (michelin.com)"
+  },
+  {
+    "file": "famous/goodyear-com.png",
+    "name": "Goodyear",
+    "category": "cars",
+    "source": "https://logo.dev (goodyear.com)"
+  },
+  {
+    "file": "famous/bridgestone-com.png",
+    "name": "Bridgestone",
+    "category": "cars",
+    "source": "https://logo.dev (bridgestone.com)"
+  },
+  {
+    "file": "famous/pirelli-com.png",
+    "name": "Pirelli",
+    "category": "cars",
+    "source": "https://logo.dev (pirelli.com)"
+  },
+  {
+    "file": "famous/chanel-com.png",
+    "name": "Chanel",
+    "category": "style",
+    "source": "https://logo.dev (chanel.com)"
+  },
+  {
+    "file": "famous/louisvuitton-com.png",
+    "name": "Louis Vuitton",
+    "aliases": [
+      "lv"
+    ],
+    "category": "style",
+    "source": "https://logo.dev (louisvuitton.com)"
+  },
+  {
+    "file": "famous/gucci-com.png",
+    "name": "Gucci",
+    "category": "style",
+    "source": "https://logo.dev (gucci.com)"
+  },
+  {
+    "file": "famous/prada-com.png",
+    "name": "Prada",
+    "category": "style",
+    "source": "https://logo.dev (prada.com)"
+  },
+  {
+    "file": "famous/versace-com.png",
+    "name": "Versace",
+    "category": "style",
+    "source": "https://logo.dev (versace.com)"
+  },
+  {
+    "file": "famous/burberry-com.png",
+    "name": "Burberry",
+    "category": "style",
+    "source": "https://logo.dev (burberry.com)"
+  },
+  {
+    "file": "famous/rolex-com.png",
+    "name": "Rolex",
+    "category": "style",
+    "source": "https://logo.dev (rolex.com)"
+  },
+  {
+    "file": "famous/lacoste-com.png",
+    "name": "Lacoste",
+    "category": "style",
+    "source": "https://logo.dev (lacoste.com)"
+  },
+  {
+    "file": "famous/ralphlauren-com.png",
+    "name": "Ralph Lauren",
+    "aliases": [
+      "polo",
+      "polo ralph lauren"
+    ],
+    "category": "style",
+    "source": "https://logo.dev (ralphlauren.com)"
+  },
+  {
+    "file": "famous/tommy-com.png",
+    "name": "Tommy Hilfiger",
+    "aliases": [
+      "tommy"
+    ],
+    "category": "style",
+    "source": "https://logo.dev (tommy.com)"
+  },
+  {
+    "file": "famous/calvinklein-com.png",
+    "name": "Calvin Klein",
+    "aliases": [
+      "ck"
+    ],
+    "category": "style",
+    "source": "https://logo.dev (calvinklein.com)"
+  },
+  {
+    "file": "famous/levi-com.png",
+    "name": "Levi's",
+    "aliases": [
+      "levis"
+    ],
+    "category": "style",
+    "source": "https://logo.dev (levi.com)"
+  },
+  {
+    "file": "famous/vans-com.png",
+    "name": "Vans",
+    "category": "style",
+    "source": "https://logo.dev (vans.com)"
+  },
+  {
+    "file": "famous/converse-com.png",
+    "name": "Converse",
+    "category": "style",
+    "source": "https://logo.dev (converse.com)"
+  },
+  {
+    "file": "famous/gap-com.png",
+    "name": "Gap",
+    "category": "style",
+    "source": "https://logo.dev (gap.com)"
+  },
+  {
+    "file": "famous/lululemon-com.png",
+    "name": "Lululemon",
+    "category": "style",
+    "source": "https://logo.dev (lululemon.com)"
+  },
+  {
+    "file": "famous/olympics-com.png",
+    "name": "Olympics",
+    "aliases": [
+      "olympic games",
+      "olympic rings"
+    ],
+    "category": "style",
+    "source": "https://logo.dev (olympics.com)"
+  },
+  {
+    "file": "famous/nfl-com.png",
+    "name": "NFL",
+    "category": "style",
+    "source": "https://logo.dev (nfl.com)"
+  },
+  {
+    "file": "famous/uefa-com.png",
+    "name": "UEFA",
+    "category": "style",
+    "source": "https://logo.dev (uefa.com)"
+  },
+  {
+    "file": "famous/fcbarcelona-com.png",
+    "name": "FC Barcelona",
+    "aliases": [
+      "barcelona",
+      "barca"
+    ],
+    "category": "style",
+    "source": "https://logo.dev (fcbarcelona.com)"
+  },
+  {
+    "file": "famous/realmadrid-com.png",
+    "name": "Real Madrid",
+    "category": "style",
+    "source": "https://logo.dev (realmadrid.com)"
+  },
+  {
+    "file": "famous/manutd-com.png",
+    "name": "Manchester United",
+    "aliases": [
+      "man united",
+      "man utd"
+    ],
+    "category": "style",
+    "source": "https://logo.dev (manutd.com)"
+  },
+  {
+    "file": "famous/liverpoolfc-com.png",
+    "name": "Liverpool",
+    "aliases": [
+      "liverpool fc"
+    ],
+    "category": "style",
+    "source": "https://logo.dev (liverpoolfc.com)"
+  }
+]

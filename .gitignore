@@ -1,0 +1,10 @@
+node_modules
+.next
+.turbo
+dist
+*.sqlite
+*.sqlite-*
+.env*.local
+.DS_Store
+next-env.d.ts
+preview*.png

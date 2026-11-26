@@ -1,0 +1,9 @@
+**/node_modules
+**/.next
+**/.turbo
+**/dist
+**/*.sqlite
+**/*.sqlite-*
+**/.env*.local
+.git
+.DS_Store

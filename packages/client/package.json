@@ -1,0 +1,23 @@
+{
+  "name": "@logo-guessr/client",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc"
+  },
+  "dependencies": {
+    "@logo-guessr/shared": "workspace:*",
+    "zod": "^4.1.0"
+  },
+  "peerDependencies": {
+    "react": ">=19"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.0",
+    "@types/bun": "^1.3.0"
+  }
+}

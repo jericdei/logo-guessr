@@ -1,0 +1,376 @@
+[
+  {
+    "file": "ph/jollibee-com-ph.png",
+    "name": "Jollibee",
+    "category": "ph",
+    "source": "https://logo.dev (jollibee.com.ph)"
+  },
+  {
+    "file": "ph/chowking-com.png",
+    "name": "Chowking",
+    "category": "ph",
+    "source": "https://logo.dev (chowking.com)"
+  },
+  {
+    "file": "ph/greenwich-com-ph.png",
+    "name": "Greenwich",
+    "aliases": [
+      "greenwich pizza"
+    ],
+    "category": "ph",
+    "source": "https://logo.dev (greenwich.com.ph)"
+  },
+  {
+    "file": "ph/manginasal-com.png",
+    "name": "Mang Inasal",
+    "category": "ph",
+    "source": "https://logo.dev (manginasal.com)"
+  },
+  {
+    "file": "ph/maxschicken-com.png",
+    "name": "Max's",
+    "aliases": [
+      "max's restaurant",
+      "max's fried chicken"
+    ],
+    "category": "ph",
+    "source": "https://logo.dev (maxschicken.com)"
+  },
+  {
+    "file": "ph/goldilocks-com-ph.png",
+    "name": "Goldilocks",
+    "aliases": [
+      "goldilocks bakeshop"
+    ],
+    "category": "ph",
+    "source": "https://logo.dev (goldilocks.com.ph)"
+  },
+  {
+    "file": "ph/redribbonbakeshop-com-ph.png",
+    "name": "Red Ribbon",
+    "aliases": [
+      "red ribbon bakeshop"
+    ],
+    "category": "ph",
+    "source": "https://logo.dev (redribbonbakeshop.com.ph)"
+  },
+  {
+    "file": "ph/potatocorner-com.png",
+    "name": "Potato Corner",
+    "category": "ph",
+    "source": "https://logo.dev (potatocorner.com)"
+  },
+  {
+    "file": "ph/boscoffee-com.png",
+    "name": "Bo's Coffee",
+    "aliases": [
+      "bos"
+    ],
+    "category": "ph",
+    "source": "https://logo.dev (boscoffee.com)"
+  },
+  {
+    "file": "ph/sanmiguel-com-ph.png",
+    "name": "San Miguel",
+    "aliases": [
+      "smc",
+      "san miguel corporation",
+      "san mig"
+    ],
+    "category": "ph",
+    "source": "https://logo.dev (sanmiguel.com.ph)"
+  },
+  {
+    "file": "ph/ginebrasanmiguel-com.png",
+    "name": "Ginebra San Miguel",
+    "aliases": [
+      "ginebra"
+    ],
+    "category": "ph",
+    "source": "https://logo.dev (ginebrasanmiguel.com)"
+  },
+  {
+    "file": "ph/rebisco-com-ph.png",
+    "name": "Rebisco",
+    "category": "ph",
+    "source": "https://logo.dev (rebisco.com.ph)"
+  },
+  {
+    "file": "ph/urc-com-ph.png",
+    "name": "URC",
+    "aliases": [
+      "universal robina"
+    ],
+    "category": "ph",
+    "source": "https://logo.dev (urc.com.ph)"
+  },
+  {
+    "file": "ph/mondenissin-com.png",
+    "name": "Monde Nissin",
+    "aliases": [
+      "monde"
+    ],
+    "category": "ph",
+    "source": "https://logo.dev (mondenissin.com)"
+  },
+  {
+    "file": "ph/smsupermalls-com.png",
+    "name": "SM",
+    "aliases": [
+      "sm supermalls",
+      "sm mall",
+      "sm malls"
+    ],
+    "category": "ph",
+    "source": "https://logo.dev (smsupermalls.com)"
+  },
+  {
+    "file": "ph/robinsonsmalls-com.png",
+    "name": "Robinsons",
+    "aliases": [
+      "robinsons malls",
+      "robinsons mall"
+    ],
+    "category": "ph",
+    "source": "https://logo.dev (robinsonsmalls.com)"
+  },
+  {
+    "file": "ph/ayala-com.png",
+    "name": "Ayala",
+    "aliases": [
+      "ayala corporation",
+      "ayala malls"
+    ],
+    "category": "ph",
+    "source": "https://logo.dev (ayala.com)"
+  },
+  {
+    "file": "ph/puregold-com-ph.png",
+    "name": "Puregold",
+    "category": "ph",
+    "source": "https://logo.dev (puregold.com.ph)"
+  },
+  {
+    "file": "ph/mercurydrug-com.png",
+    "name": "Mercury Drug",
+    "aliases": [
+      "mercury"
+    ],
+    "category": "ph",
+    "source": "https://logo.dev (mercurydrug.com)"
+  },
+  {
+    "file": "ph/nationalbookstore-com.png",
+    "name": "National Book Store",
+    "aliases": [
+      "nbs",
+      "national bookstore"
+    ],
+    "category": "ph",
+    "source": "https://logo.dev (nationalbookstore.com)"
+  },
+  {
+    "file": "ph/bench-com-ph.png",
+    "name": "Bench",
+    "category": "ph",
+    "source": "https://logo.dev (bench.com.ph)"
+  },
+  {
+    "file": "ph/penshoppe-com.png",
+    "name": "Penshoppe",
+    "category": "ph",
+    "source": "https://logo.dev (penshoppe.com)"
+  },
+  {
+    "file": "ph/globe-com-ph.png",
+    "name": "Globe",
+    "aliases": [
+      "globe telecom"
+    ],
+    "category": "ph",
+    "source": "https://logo.dev (globe.com.ph)"
+  },
+  {
+    "file": "ph/smart-com-ph.png",
+    "name": "Smart",
+    "aliases": [
+      "smart communications"
+    ],
+    "category": "ph",
+    "source": "https://logo.dev (smart.com.ph)"
+  },
+  {
+    "file": "ph/pldt-com.png",
+    "name": "PLDT",
+    "category": "ph",
+    "source": "https://logo.dev (pldt.com)"
+  },
+  {
+    "file": "ph/dito-ph.png",
+    "name": "DITO",
+    "aliases": [
+      "dito telecommunity"
+    ],
+    "category": "ph",
+    "source": "https://logo.dev (dito.ph)"
+  },
+  {
+    "file": "ph/convergeict-com.png",
+    "name": "Converge",
+    "aliases": [
+      "converge ict"
+    ],
+    "category": "ph",
+    "source": "https://logo.dev (convergeict.com)"
+  },
+  {
+    "file": "ph/meralco-com-ph.png",
+    "name": "Meralco",
+    "category": "ph",
+    "source": "https://logo.dev (meralco.com.ph)"
+  },
+  {
+    "file": "ph/gcash-com.png",
+    "name": "GCash",
+    "category": "ph",
+    "source": "https://logo.dev (gcash.com)"
+  },
+  {
+    "file": "ph/maya-ph.png",
+    "name": "Maya",
+    "aliases": [
+      "paymaya"
+    ],
+    "category": "ph",
+    "source": "https://logo.dev (maya.ph)"
+  },
+  {
+    "file": "ph/bdo-com-ph.png",
+    "name": "BDO",
+    "aliases": [
+      "bdo unibank",
+      "banco de oro"
+    ],
+    "category": "ph",
+    "source": "https://logo.dev (bdo.com.ph)"
+  },
+  {
+    "file": "ph/bpi-com-ph.png",
+    "name": "BPI",
+    "aliases": [
+      "bank of the philippine islands"
+    ],
+    "category": "ph",
+    "source": "https://logo.dev (bpi.com.ph)"
+  },
+  {
+    "file": "ph/metrobank-com-ph.png",
+    "name": "Metrobank",
+    "category": "ph",
+    "source": "https://logo.dev (metrobank.com.ph)"
+  },
+  {
+    "file": "ph/landbank-com.png",
+    "name": "Landbank",
+    "aliases": [
+      "land bank",
+      "land bank of the philippines"
+    ],
+    "category": "ph",
+    "source": "https://logo.dev (landbank.com)"
+  },
+  {
+    "file": "ph/unionbankph-com.png",
+    "name": "UnionBank",
+    "aliases": [
+      "union bank"
+    ],
+    "category": "ph",
+    "source": "https://logo.dev (unionbankph.com)"
+  },
+  {
+    "file": "ph/securitybank-com.png",
+    "name": "Security Bank",
+    "category": "ph",
+    "source": "https://logo.dev (securitybank.com)"
+  },
+  {
+    "file": "ph/rcbc-com.png",
+    "name": "RCBC",
+    "category": "ph",
+    "source": "https://logo.dev (rcbc.com)"
+  },
+  {
+    "file": "ph/cebuanalhuillier-com.png",
+    "name": "Cebuana Lhuillier",
+    "aliases": [
+      "cebuana"
+    ],
+    "category": "ph",
+    "source": "https://logo.dev (cebuanalhuillier.com)"
+  },
+  {
+    "file": "ph/philippineairlines-com.png",
+    "name": "Philippine Airlines",
+    "aliases": [
+      "pal"
+    ],
+    "category": "ph",
+    "source": "https://logo.dev (philippineairlines.com)"
+  },
+  {
+    "file": "ph/cebupacificair-com.png",
+    "name": "Cebu Pacific",
+    "aliases": [
+      "cebu pac"
+    ],
+    "category": "ph",
+    "source": "https://logo.dev (cebupacificair.com)"
+  },
+  {
+    "file": "ph/petron-com.png",
+    "name": "Petron",
+    "category": "ph",
+    "source": "https://logo.dev (petron.com)"
+  },
+  {
+    "file": "ph/lbcexpress-com.png",
+    "name": "LBC",
+    "aliases": [
+      "lbc express"
+    ],
+    "category": "ph",
+    "source": "https://logo.dev (lbcexpress.com)"
+  },
+  {
+    "file": "ph/angkas-com.png",
+    "name": "Angkas",
+    "category": "ph",
+    "source": "https://logo.dev (angkas.com)"
+  },
+  {
+    "file": "ph/abs-cbn-com.png",
+    "name": "ABS-CBN",
+    "aliases": [
+      "abs"
+    ],
+    "category": "ph",
+    "source": "https://logo.dev (abs-cbn.com)"
+  },
+  {
+    "file": "ph/gmanetwork-com.png",
+    "name": "GMA",
+    "aliases": [
+      "gma network",
+      "gma 7"
+    ],
+    "category": "ph",
+    "source": "https://logo.dev (gmanetwork.com)"
+  },
+  {
+    "file": "ph/tv5-com-ph.png",
+    "name": "TV5",
+    "category": "ph",
+    "source": "https://logo.dev (tv5.com.ph)"
+  }
+]

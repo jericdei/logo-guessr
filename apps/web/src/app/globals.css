@@ -1,0 +1,119 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-body), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-display), ui-sans-serif, system-ui, sans-serif;
+
+  --color-night-950: #07061a;
+  --color-night-900: #0e0c26;
+  --color-night-800: #191540;
+  --color-lime: #c6f432;
+  --color-lime-deep: #7f9e12;
+  --color-hot: #ff4fa3;
+  --color-electric: #7c5cff;
+  --color-aqua: #2ee6d6;
+
+  --animate-pop-in: pop-in 0.45s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+  --animate-slide-up: slide-up 0.3s ease-out both;
+  --animate-wiggle: wiggle 2.4s ease-in-out infinite;
+  --animate-confetti: confetti 3.2s linear infinite;
+  --animate-float-up: float-up 2.2s ease-out forwards;
+  --animate-fade-in: fade-in 0.5s ease-out both;
+
+  @keyframes pop-in {
+    from {
+      opacity: 0;
+      transform: scale(0.85) translateY(10px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+  @keyframes fade-in {
+    from {
+      opacity: 0.35;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+  @keyframes slide-up {
+    from {
+      opacity: 0;
+      transform: translateY(6px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+  @keyframes wiggle {
+    0%,
+    100% {
+      transform: rotate(-3deg);
+    }
+    50% {
+      transform: rotate(3deg);
+    }
+  }
+  @keyframes float-up {
+    0% {
+      opacity: 0;
+      transform: translate(0, 0) scale(0.6);
+    }
+    15% {
+      opacity: 1;
+      transform: translate(calc(var(--drift) * 0.2), -12cqh) scale(1.15);
+    }
+    100% {
+      opacity: 0;
+      transform: translate(var(--drift), -80cqh) scale(1);
+    }
+  }
+  @keyframes confetti {
+    from {
+      transform: translateY(-10vh) rotate(0deg);
+      opacity: 1;
+    }
+    to {
+      transform: translateY(110vh) rotate(720deg);
+      opacity: 0.6;
+    }
+  }
+}
+
+@layer base {
+  html {
+    color-scheme: dark;
+  }
+  body {
+    @apply min-h-dvh bg-night-950 font-sans text-white antialiased;
+  }
+  /* Game screen on phones: nothing scrolls except the chat, so iOS has no page to drag around. */
+  @media (width < 64rem) {
+    html.app-locked,
+    html.app-locked body {
+      height: 100%;
+      overflow: hidden;
+      overscroll-behavior: none;
+    }
+  }
+  ::selection {
+    @apply bg-lime text-night-950;
+  }
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-lime;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    /* biome-ignore lint/complexity/noImportantStyles: reduced-motion must beat utility classes */
+    animation-duration: 0.01ms !important;
+    /* biome-ignore lint/complexity/noImportantStyles: reduced-motion must beat utility classes */
+    animation-iteration-count: 1 !important;
+  }
+}

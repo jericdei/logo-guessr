@@ -1,0 +1,3 @@
+[install]
+# Flat node_modules (npm-style), shared with the doodle setup.
+linker = "hoisted"
